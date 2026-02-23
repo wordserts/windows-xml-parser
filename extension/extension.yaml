@@ -1,0 +1,13 @@
+name: custom:windows.iis.apppool.monitor
+version: 1.0.5
+minDynatraceVersion: "1.268"
+author:
+  name: Vince
+
+python:
+  runtime:
+    module: iis_apppool_monitor
+    version:
+      min: "3.10"
+  activation:
+    local: {}
